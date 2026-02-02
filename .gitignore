@@ -1,0 +1,5 @@
+uploads/
+*.pdf
+*.docx
+__pycache__/
+.env
